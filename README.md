@@ -1,6 +1,6 @@
 # Saaqib Mosharraf
 
-**UT Austin** · Data science, management information systems and applied AI  
+**UT Austin** · Data science + MIS Major  
 [LinkedIn](https://www.linkedin.com/in/saaqib-mosharraf/) · [Interactive demo](https://saaqibmosharraf27.github.io/liftlab/)
 
 I build data pipelines and study how people make decisions with the results. At Citi, I worked on data quality checks for equity records. For CapMetro, I used geospatial analysis to evaluate potential station locations in Austin.
